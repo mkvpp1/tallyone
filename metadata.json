@@ -1,0 +1,6 @@
+{
+  "name": "tallyone — Android Studio Source & Preview",
+  "description": "Ready-to-compile Kotlin & Material Design 3 source code, launcher icon setup, and live interactive preview for com.technoworm.tallyone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
